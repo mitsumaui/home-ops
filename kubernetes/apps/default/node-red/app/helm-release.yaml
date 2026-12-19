@@ -15,7 +15,7 @@ spec:
           app:
             image:
               repository: nodered/node-red
-              tag: 4.1.18-18-minimal@sha256:62a8d9f63c7c784f888883b66f163a7c0f3385f3abc0573faa36511b7ada5c20
+              tag: 4.1.20-18-minimal@sha256:b0bd42a2af3f59cae77970700276d04afe46d45dcd64db940c22cd5f5ed84241
             env:
               TZ: Europe/London
 
