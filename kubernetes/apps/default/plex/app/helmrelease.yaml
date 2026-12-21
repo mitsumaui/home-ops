@@ -177,5 +177,11 @@ spec:
         globalMounts:
           - path: /media
             readOnly: true
+      transcoded:
+        type: nfs
+        server: "10.0.30.2"
+        path: /mnt/ApeVault/PlexTranscoded/
+        globalMounts:
+          - path: /media-transcoded
       tmp:
         type: emptyDir
