@@ -4,8 +4,9 @@ kind: Connector
 metadata:
   name: home-ops
 spec:
-  replicas: 1
+  replicas: 2
   hostnamePrefix: home-ops
+  proxyClass: home-ops
   subnetRouter:
     advertiseRoutes:
       - 10.0.30.30/32

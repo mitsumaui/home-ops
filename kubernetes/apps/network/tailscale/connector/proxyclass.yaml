@@ -1,0 +1,17 @@
+---
+apiVersion: tailscale.com/v1alpha1
+kind: ProxyClass
+metadata:
+  name: home-ops
+spec:
+  statefulSet:
+    pod:
+      labels:
+        app.kubernetes.io/name: tailscale-home-ops-connector
+      affinity:
+        podAntiAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            - labelSelector:
+                matchLabels:
+                  app.kubernetes.io/name: tailscale-home-ops-connector
+              topologyKey: kubernetes.io/hostname
