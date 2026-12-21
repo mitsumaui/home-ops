@@ -13,3 +13,5 @@ resources:
   - ./envoy-gateway/ks.yaml
   - ./k8s-gateway/ks.yaml
   - ./unifi-dns/ks.yaml
+  - ./tailscale/ks.yaml
+  - ./tailscale/connector-ks.yaml

@@ -1,0 +1,13 @@
+---
+apiVersion: tailscale.com/v1alpha1
+kind: Connector
+metadata:
+  name: home-ops
+spec:
+  replicas: 1
+  hostnamePrefix: home-ops
+  subnetRouter:
+    advertiseRoutes:
+      - 10.0.30.30/32
+      - 10.0.30.31/32
+      - 10.0.30.32/32

@@ -1,0 +1,22 @@
+---
+apiVersion: helm.toolkit.fluxcd.io/v2
+kind: HelmRelease
+metadata:
+  name: tailscale
+spec:
+  chart:
+    spec:
+      chart: tailscale-operator
+      interval: 1h
+      sourceRef:
+        kind: HelmRepository
+        name: tailscale
+      version: 1.106.6
+  interval: 1h
+  values:
+    annotations:
+      secret.reloader.stakater.com/reload: operator-oauth
+    installCRDs: true
+    operatorConfig:
+      defaultTags:
+        - tag:k8s-operator
