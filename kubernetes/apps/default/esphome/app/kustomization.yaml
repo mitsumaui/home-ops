@@ -4,5 +4,7 @@ kind: Kustomization
 namespace: default
 resources:
   - ./ocirepository.yaml
+  - ./oidc-secret.sops.yaml
   - ./helm-release.yaml
+  - ./securitypolicy.yaml
 
