@@ -8,4 +8,6 @@ components:
 
 resources:
   - ./namespace.yaml
+  - ./kubesearch-mcp/ks.yaml
   - ./open-webui/ks.yaml
+  - ./unifi-mcp/ks.yaml
