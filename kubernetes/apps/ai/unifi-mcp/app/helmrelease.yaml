@@ -30,6 +30,7 @@ spec:
               UNIFI_MCP_PORT: &port 3000
               UNIFI_MCP_STDIO_ENABLED: "false"
               UNIFI_READ_ONLY: "true"
+              UNIFI_MCP_ALLOWED_HOSTS: localhost,127.0.0.1,unifi-mcp.${SECRET_DOMAIN},unifi-mcp.ai.svc.cluster.local
             envFrom:
               - secretRef:
                   name: unifi-mcp-secret
