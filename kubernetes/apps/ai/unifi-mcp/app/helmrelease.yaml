@@ -20,9 +20,9 @@ spec:
               repository: ghcr.io/sirkirby/unifi-network-mcp
               tag: latest
             env:
-              UNIFI_HOST: unifi.internal
-              # UNIFI_NETWORK_HOST: https://10.0.30.1
-              # UNIFI_NETWORK_PORT: "443"
+              # UNIFI_HOST: unifi.internal
+              UNIFI_NETWORK_HOST: 10.0.30.1
+              UNIFI_NETWORK_PORT: "443"
               # UNIFI_NETWORK_SITE: default
               UNIFI_NETWORK_VERIFY_SSL: "false"
               UNIFI_MCP_HTTP_ENABLED: "true"
