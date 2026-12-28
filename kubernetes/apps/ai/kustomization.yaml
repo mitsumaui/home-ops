@@ -11,3 +11,4 @@ resources:
   - ./kubesearch-mcp/ks.yaml
   # - ./open-webui/ks.yaml
   - ./unifi-mcp/ks.yaml
+  - ./hass-mcp/ks.yaml
