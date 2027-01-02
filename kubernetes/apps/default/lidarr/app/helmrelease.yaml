@@ -18,7 +18,7 @@ spec:
           app:
             image:
               repository: ghcr.io/raefon/lidarr-nightly
-              tag: 4.0.0@sha256:37b97f7373051df0b7a213167f94f0d815f8e91978fb966a55239ef529654b95
+              tag: 4.0.0@sha256:796d6da7fa607e208c4add22140b24473a0f4f13ab904a4ca31cb87965c0e391
             env:
               LIDARR__APP__INSTANCENAME: Lidarr
               LIDARR__APP__THEME: dark
